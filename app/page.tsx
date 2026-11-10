@@ -389,16 +389,16 @@ function AboutTeaser() {
             <div className="relative">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/img-lifestyle-mountains.jpg"
-                alt="Taiga iced drink held up against the Blue Ridge mountains"
-                className="rounded-2xl w-full object-cover object-top"
+                src="/photo-event-cart-storefront.webp"
+                alt="Taiga coffee cart with a red espresso machine and grinder set up outside a storefront"
+                className="rounded-2xl w-full object-cover object-bottom"
                 style={{ aspectRatio: "1/1", maxHeight: "480px" }}
               />
               {/* Floating inset photo */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/img-kids-cups.jpg"
-                alt="Community enjoying Taiga coffee"
+                src="/photo-event-drink-handoff-inset.webp"
+                alt="Taiga barista handing an iced coffee to a guest at the cart"
                 className="absolute -bottom-6 -left-4 sm:-left-8 w-2/5 rounded-xl object-cover border-4 border-white shadow-lg"
                 style={{ aspectRatio: "1" }}
               />

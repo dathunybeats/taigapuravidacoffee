@@ -31,6 +31,7 @@ export default function ServicesPage() {
       <main>
         <ServicesHero />
         <ServiceCards />
+        <BottledIcedLattes />
         <WhatWeBring />
         <WhatsIncluded />
         <CateringInAction />
@@ -152,6 +153,55 @@ function ServiceCards() {
             </ScrollReveal>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* ── Bottled iced lattes ── */
+
+function BottledIcedLattes() {
+  return (
+    <section className="bg-[#FAF6F0] pb-20 sm:pb-32">
+      <div className="max-w-6xl mx-auto px-5 sm:px-12">
+        <ScrollReveal>
+          <div className="flex items-end justify-between gap-6 mb-6 sm:mb-8">
+            <p className="text-[#C4622D] text-[10px] sm:text-xs tracking-[0.35em] uppercase">
+              Bottled Iced Lattes
+            </p>
+            <a
+              href="mailto:info@taigapuravidacoffee.com"
+              className="text-[#5C2D0E]/70 hover:text-[#2B1608] text-[10px] sm:text-xs tracking-[0.2em] uppercase underline underline-offset-4 transition-colors"
+            >
+              Order by email
+            </a>
+          </div>
+        </ScrollReveal>
+        <ScrollReveal delay={80}>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/photo-iced-lattes-four-flavors.webp"
+              alt="Four bottled Taiga iced lattes in Mexican, Vanilla, Strawberry and Coco flavors laid out on grass"
+              className="rounded-2xl w-full h-full object-cover col-span-2"
+              style={{ aspectRatio: "3/2" }}
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/photo-iced-latte-mexican.webp"
+              alt="Hand holding a bottled Taiga Mexican iced latte outdoors"
+              className="rounded-2xl w-full h-full object-cover"
+              style={{ aspectRatio: "3/4" }}
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/photo-iced-latte-strawberry.webp"
+              alt="Hand holding a bottled Taiga Strawberry iced latte"
+              className="rounded-2xl w-full h-full object-cover"
+              style={{ aspectRatio: "3/4" }}
+            />
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   );
@@ -329,6 +379,25 @@ function CateringInAction() {
               alt="Full Taiga coffee cart setup with barista and guest"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "340px" }}
+            />
+          </ScrollReveal>
+          {/* Row 3: event photos, two landscape shots */}
+          <ScrollReveal delay={60} className="col-span-6 sm:col-span-3">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/photo-event-drink-handoff-2.webp"
+              alt="Taiga barista handing an iced coffee across the espresso machine to a guest"
+              className="rounded-2xl w-full object-cover"
+              style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "340px" }}
+            />
+          </ScrollReveal>
+          <ScrollReveal delay={140} className="col-span-6 sm:col-span-3">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/photo-event-grinder-espresso-machine.webp"
+              alt="Coffee grinder full of beans next to a red espresso machine on the Taiga cart"
+              className="rounded-2xl w-full object-cover"
+              style={{ aspectRatio: "4/3", objectPosition: "center 70%", maxHeight: "340px" }}
             />
           </ScrollReveal>
         </div>
