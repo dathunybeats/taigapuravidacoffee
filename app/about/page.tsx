@@ -209,10 +209,14 @@ function CommunityCTA() {
             <ScrollReveal delay={150}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/img-charlottesville.png"
-                alt="Downtown Charlottesville, Virginia, the heart of our community"
+                src="/photo-event-drink-handoff-2.webp"
+                width={1600}
+                height={1067}
+                loading="lazy"
+                decoding="async"
+                alt="Taiga barista handing an iced coffee across the espresso machine to a guest"
                 className="rounded-2xl w-full object-cover"
-                style={{ aspectRatio: "1/1", maxHeight: "460px" }}
+                style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "460px" }}
               />
             </ScrollReveal>
 

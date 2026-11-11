@@ -51,7 +51,7 @@ function ServicesHero() {
       {/* Right-side photo */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/photo-hand-latte.png"
+        src="/photo-espresso-pull.jpg"
         alt=""
         aria-hidden="true"
         className="absolute right-0 top-0 h-full w-[42%] object-cover object-center hidden sm:block pointer-events-none select-none"
@@ -359,10 +359,14 @@ function CateringInAction() {
           <ScrollReveal delay={80} className="col-span-6 sm:col-span-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/photo-espresso-pull.jpg"
-              alt="Espresso being pulled into a Taiga branded cup"
+              src="/photo-event-cart-storefront.webp"
+              width={1152}
+              height={1400}
+              loading="lazy"
+              decoding="async"
+              alt="Taiga coffee cart with a red espresso machine and grinder set up outside a storefront"
               className="rounded-2xl w-full object-cover sm:mt-10"
-              style={{ aspectRatio: "3/4", objectPosition: "center", maxHeight: "400px" }}
+              style={{ aspectRatio: "3/4", objectPosition: "center bottom", maxHeight: "400px" }}
             />
           </ScrollReveal>
           <ScrollReveal delay={160} className="col-span-6 sm:col-span-2">
@@ -450,27 +454,18 @@ const eventTypes = [
     title: "Your wedding day deserves more than average coffee.",
     desc: "We design a signature drink menu around your palette and event theme, from specialty lattes to seasonal favorites. Guests love the experience; couples love the ease. We handle logistics from delivery to teardown.",
     highlights: ["Signature drink menus", "Latte art on request", "Dairy-free & decaf options", "Branded cups available"],
-    img: "/img-wedding.png",
-    imgAlt: "Beautiful floral arrangement at a wedding welcome sign",
-    imgRight: false,
   },
   {
     tag: "Corporate Events",
     title: "Impress clients. Energize your team.",
     desc: "From product launches to all-hands meetings, an espresso bar changes the energy of any corporate event. We arrive early, set up seamlessly, and serve high-volume drinks without the café line.",
     highlights: ["High-volume service", "Office catering", "Product launches", "Conference & team days"],
-    img: "/img-corporate-event.png",
-    imgAlt: "Taiga barista serving guests at the coffee cart during a corporate event",
-    imgRight: true,
   },
   {
     tag: "Private Parties",
     title: "Any occasion worth celebrating deserves great coffee.",
     desc: "Birthdays, vineyard celebrations, graduations, pop-up markets. We tailor every detail to your event. We serve throughout Central Virginia and the greater Mid-Atlantic region.",
     highlights: ["Flexible setup & sizing", "Outdoor & vineyard events", "University & campus events", "Pop-ups & markets"],
-    img: "/img-private-party.png",
-    imgAlt: "Guests raising glasses at an intimate private dinner party",
-    imgRight: false,
   },
 ];
 
@@ -488,30 +483,21 @@ function EventTypes() {
           </div>
         </ScrollReveal>
 
-        <div className="space-y-20 sm:space-y-28">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6">
           {eventTypes.map((e, i) => (
-            <ScrollReveal key={e.tag} delay={60}>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 sm:gap-20 items-center">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={e.img}
-                  alt={e.imgAlt}
-                  className={`rounded-2xl w-full object-cover ${e.imgRight ? "sm:order-last" : ""}`}
-                  style={{ aspectRatio: "4/3", maxHeight: "380px" }}
-                />
-                <div className={e.imgRight ? "sm:order-first" : ""}>
-                  <p className="text-[#C4622D] text-[10px] sm:text-xs tracking-[0.35em] uppercase mb-4">{e.tag}</p>
-                  <h3 className="text-[#2B1608] text-2xl sm:text-3xl leading-snug mb-4">{e.title}</h3>
-                  <p className="text-[#5C2D0E]/60 text-sm leading-7 font-light mb-7">{e.desc}</p>
-                  <ul className="space-y-2">
-                    {e.highlights.map(h => (
-                      <li key={h} className="flex items-center gap-2.5 text-sm text-[#5C2D0E]/70 font-light">
-                        <span className="w-1 h-1 rounded-full bg-[#C4622D] shrink-0" />
-                        {h}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+            <ScrollReveal key={e.tag} delay={i * 80}>
+              <div className="bg-[#FAF6F0] border border-[#EDD9B8]/60 rounded-2xl p-7 sm:p-10 lg:p-8 xl:p-10 h-full flex flex-col">
+                <p className="text-[#C4622D] text-[10px] sm:text-xs tracking-[0.35em] uppercase mb-4">{e.tag}</p>
+                <h3 className="text-[#2B1608] text-2xl sm:text-3xl lg:text-2xl xl:text-[1.7rem] leading-snug mb-4">{e.title}</h3>
+                <p className="text-[#5C2D0E]/60 text-sm leading-7 font-light mb-7">{e.desc}</p>
+                <ul className="mt-auto space-y-2">
+                  {e.highlights.map(h => (
+                    <li key={h} className="flex items-center gap-2.5 text-sm text-[#5C2D0E]/70 font-light">
+                      <span className="w-1 h-1 rounded-full bg-[#C4622D] shrink-0" />
+                      {h}
+                    </li>
+                  ))}
+                </ul>
               </div>
             </ScrollReveal>
           ))}

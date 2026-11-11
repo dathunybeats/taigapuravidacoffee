@@ -253,10 +253,14 @@ function PhotoStrip() {
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/photo-hand-latte.png"
-              alt="Hand holding a beautifully crafted latte"
+              src="/photo-event-grinder-espresso-machine.webp"
+              width={1400}
+              height={1269}
+              loading="lazy"
+              decoding="async"
+              alt="Coffee grinder full of beans next to a red espresso machine on the Taiga cart"
               className="rounded-2xl w-full object-cover hidden sm:block"
-              style={{ aspectRatio: "3/4", objectPosition: "center top", maxHeight: "320px" }}
+              style={{ aspectRatio: "3/4", objectPosition: "center", maxHeight: "320px" }}
             />
           </div>
         </ScrollReveal>

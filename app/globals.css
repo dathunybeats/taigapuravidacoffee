@@ -273,3 +273,11 @@ button, [role="button"], a, select, label[for] {
 .page-enter {
   animation: page-fade-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
+
+/* ── Photo tone ── */
+/* One light, warm grade on every real photo so shots from different events
+   (indoor office light, outdoor sun, farm) read as one set. Display only:
+   the files are untouched. Delete this rule to turn it off. */
+img[src^="/photo-"] {
+  filter: saturate(0.9) sepia(0.08) contrast(1.03);
+}
