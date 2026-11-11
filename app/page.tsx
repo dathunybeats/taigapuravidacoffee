@@ -390,6 +390,10 @@ function AboutTeaser() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-event-cart-storefront.webp"
+                width={1152}
+                height={1400}
+                loading="lazy"
+                decoding="async"
                 alt="Taiga coffee cart with a red espresso machine and grinder set up outside a storefront"
                 className="rounded-2xl w-full object-cover object-bottom"
                 style={{ aspectRatio: "1/1", maxHeight: "480px" }}
@@ -398,6 +402,10 @@ function AboutTeaser() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-event-drink-handoff-inset.webp"
+                width={800}
+                height={800}
+                loading="lazy"
+                decoding="async"
                 alt="Taiga barista handing an iced coffee to a guest at the cart"
                 className="absolute -bottom-6 -left-4 sm:-left-8 w-2/5 rounded-xl object-cover border-4 border-white shadow-lg"
                 style={{ aspectRatio: "1" }}

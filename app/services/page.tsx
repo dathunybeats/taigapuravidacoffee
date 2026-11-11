@@ -182,6 +182,10 @@ function BottledIcedLattes() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-iced-lattes-four-flavors.webp"
+              width={1200}
+              height={800}
+              loading="lazy"
+              decoding="async"
               alt="Four bottled Taiga iced lattes in Mexican, Vanilla, Strawberry and Coco flavors laid out on grass"
               className="rounded-2xl w-full h-full object-cover col-span-2"
               style={{ aspectRatio: "3/2" }}
@@ -189,6 +193,10 @@ function BottledIcedLattes() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-iced-latte-mexican.webp"
+              width={667}
+              height={1000}
+              loading="lazy"
+              decoding="async"
               alt="Hand holding a bottled Taiga Mexican iced latte outdoors"
               className="rounded-2xl w-full h-full object-cover"
               style={{ aspectRatio: "3/4" }}
@@ -196,6 +204,10 @@ function BottledIcedLattes() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-iced-latte-strawberry.webp"
+              width={667}
+              height={1000}
+              loading="lazy"
+              decoding="async"
               alt="Hand holding a bottled Taiga Strawberry iced latte"
               className="rounded-2xl w-full h-full object-cover"
               style={{ aspectRatio: "3/4" }}
@@ -386,6 +398,10 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-event-drink-handoff-2.webp"
+              width={1600}
+              height={1067}
+              loading="lazy"
+              decoding="async"
               alt="Taiga barista handing an iced coffee across the espresso machine to a guest"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "340px" }}
@@ -395,9 +411,13 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-event-grinder-espresso-machine.webp"
+              width={1400}
+              height={1269}
+              loading="lazy"
+              decoding="async"
               alt="Coffee grinder full of beans next to a red espresso machine on the Taiga cart"
               className="rounded-2xl w-full object-cover"
-              style={{ aspectRatio: "4/3", objectPosition: "center 70%", maxHeight: "340px" }}
+              style={{ aspectRatio: "4/3", objectPosition: "center 15%", maxHeight: "340px" }}
             />
           </ScrollReveal>
         </div>
