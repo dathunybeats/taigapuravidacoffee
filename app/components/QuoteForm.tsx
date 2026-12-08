@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, FormEvent } from "react";
+import React, { useId, useState, FormEvent } from "react";
 
 type Status = "idle" | "loading" | "success" | "error";
 type ErrorDetail = string | null;
@@ -15,6 +15,7 @@ interface FormData {
 }
 
 export default function QuoteForm() {
+  const uid = useId();
   const [status, setStatus] = useState<Status>("idle");
   const [errorDetail, setErrorDetail] = useState<ErrorDetail>(null);
   const [form, setForm] = useState<FormData>({
@@ -54,7 +55,7 @@ export default function QuoteForm() {
   }
 
   const inputCls =
-    "w-full min-w-0 bg-white border border-[#EDD9B8] rounded-xl px-4 py-3 text-[#2B1608] text-sm placeholder:text-[#2B1608]/30 focus:outline-none focus:border-[#C4622D] transition-colors";
+    "w-full min-w-0 bg-white border border-[#EDD9B8] rounded-xl px-4 py-3 text-[#2B1608] text-base sm:text-sm placeholder:text-[#2B1608]/30 focus:outline-none focus:border-[#C4622D] transition-colors";
   const labelCls =
     "block text-[#2B1608]/50 text-[10px] tracking-[0.2em] uppercase mb-1.5";
 
@@ -80,9 +81,11 @@ export default function QuoteForm() {
     <form onSubmit={handleSubmit} className="space-y-4">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className={labelCls}>Name *</label>
+          <label htmlFor={`${uid}-name`} className={labelCls}>Name *</label>
           <input
+            id={`${uid}-name`}
             type="text"
+            autoComplete="name"
             className={inputCls}
             placeholder="Jane Smith"
             value={form.name}
@@ -91,9 +94,11 @@ export default function QuoteForm() {
           />
         </div>
         <div>
-          <label className={labelCls}>Email *</label>
+          <label htmlFor={`${uid}-email`} className={labelCls}>Email *</label>
           <input
+            id={`${uid}-email`}
             type="email"
+            autoComplete="email"
             className={inputCls}
             placeholder="jane@company.com"
             value={form.email}
@@ -105,9 +110,11 @@ export default function QuoteForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className={labelCls}>Phone</label>
+          <label htmlFor={`${uid}-phone`} className={labelCls}>Phone</label>
           <input
+            id={`${uid}-phone`}
             type="tel"
+            autoComplete="tel"
             className={inputCls}
             placeholder="(555) 000-0000"
             value={form.phone}
@@ -115,8 +122,9 @@ export default function QuoteForm() {
           />
         </div>
         <div>
-          <label className={labelCls}>Event Type *</label>
+          <label htmlFor={`${uid}-eventType`} className={labelCls}>Event Type *</label>
           <select
+            id={`${uid}-eventType`}
             className={`${inputCls} appearance-none bg-[url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%232B1608' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")] bg-no-repeat bg-[right_1rem_center]`}
             value={form.eventType}
             onChange={(e) => set("eventType", e.target.value)}
@@ -132,8 +140,9 @@ export default function QuoteForm() {
       </div>
 
       <div>
-        <label className={labelCls}>Event Date *</label>
+        <label htmlFor={`${uid}-eventDate`} className={labelCls}>Event Date *</label>
         <input
+          id={`${uid}-eventDate`}
           type="date"
           className={inputCls}
           value={form.eventDate}
@@ -143,8 +152,9 @@ export default function QuoteForm() {
       </div>
 
       <div>
-        <label className={labelCls}>Tell us about your event</label>
+        <label htmlFor={`${uid}-message`} className={labelCls}>Tell us about your event</label>
         <textarea
+          id={`${uid}-message`}
           className={`${inputCls} resize-none`}
           rows={4}
           placeholder="Number of guests, location, any special requests…"

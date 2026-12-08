@@ -6,7 +6,7 @@ const navStyle: React.CSSProperties = {
 };
 
 export default function SiteFooter() {
-  const linkCls = "text-[#EDD9B8]/45 hover:text-[#EDD9B8] text-[10px] tracking-[0.2em] uppercase transition-colors";
+  const linkCls = "text-[#EDD9B8]/45 hover:text-[#EDD9B8] text-[10px] tracking-[0.2em] uppercase transition-colors inline-block py-3 -my-3";
 
   return (
     <footer className="bg-[#2B1608] border-t border-[#EDD9B8]/10 py-12 sm:py-16">
@@ -15,7 +15,7 @@ export default function SiteFooter() {
           <div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/logo-horizontal.png"
+              src="/r/logo-horizontal-400.webp" width={400} height={144}
               alt="Taiga Pura Vida Coffee"
               className="h-7 object-contain brightness-0 invert opacity-70 mb-3"
               style={{ width: "auto" }}
@@ -35,7 +35,7 @@ export default function SiteFooter() {
 
         <div className="border-t border-[#EDD9B8]/10 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
           <p className="text-[#EDD9B8]/20 text-xs">© 2026 Taiga Pura Vida Coffee · Charlottesville, VA</p>
-          <a href="mailto:info@taigapuravidacoffee.com" className="text-[#EDD9B8]/20 hover:text-[#EDD9B8]/50 text-xs transition-colors">
+          <a href="mailto:info@taigapuravidacoffee.com" className="text-[#EDD9B8]/20 hover:text-[#EDD9B8]/50 text-xs transition-colors inline-block py-3 -my-3">
             info@taigapuravidacoffee.com
           </a>
         </div>
