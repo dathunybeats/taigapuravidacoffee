@@ -38,7 +38,7 @@ export default function SiteNav({ active }: { active?: "home" | "about" | "servi
         <a href="/" aria-label="Taiga Pura Vida Coffee - home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/logo-horizontal.png"
+            src="/r/logo-horizontal-400.webp" width={400} height={144}
             alt="Taiga Pura Vida Coffee"
             className="h-7 sm:h-9 object-contain brightness-0 invert"
             style={{ width: "auto" }}

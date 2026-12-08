@@ -52,6 +52,10 @@ function ServicesHero() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/photo-espresso-pull.jpg"
+        srcSet="/r/photo-espresso-pull-360.webp 360w, /r/photo-espresso-pull-480.webp 480w, /r/photo-espresso-pull-640.webp 640w, /r/photo-espresso-pull-800.webp 800w, /r/photo-espresso-pull-1000.webp 1000w, /r/photo-espresso-pull-1066.webp 1066w"
+        sizes="(min-width: 1024px) 538px, (min-width: 640px) 430px, (min-width: 480px) 430px, 430px"
+        loading="lazy"
+        decoding="async"
         alt=""
         aria-hidden="true"
         className="absolute right-0 top-0 h-full w-[42%] object-cover object-center hidden sm:block pointer-events-none select-none"
@@ -64,7 +68,7 @@ function ServicesHero() {
       {/* Mobile jaguar */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/logo-mark-black.png"
+        src="/r/logo-mark-black-480.webp" width={480} height={286} loading="lazy" decoding="async"
         alt=""
         aria-hidden="true"
         className="absolute right-3 bottom-3 brightness-0 invert pointer-events-none select-none sm:hidden"
@@ -91,28 +95,28 @@ function ServicesHero() {
 const services = [
   {
     number: "01",
-    icon: "/icon-latte.png",
+    icon: "/r/icon-latte.webp",
     title: "Coffee Catering",
     body: "Our flagship service. A full-service mobile coffee bar with trained baristas, specialty-grade Costa Rican beans, and everything needed for a seamless, memorable experience, from setup to teardown.",
     details: ["Espresso-based drinks", "Seasonal specialties", "Dairy-free & decaf options", "Branded cups available"],
   },
   {
     number: "02",
-    icon: "/icon-iced-coffee.png",
+    icon: "/r/icon-iced-coffee.webp",
     title: "Espresso Bar",
     body: "Hand-crafted drinks made to order. Cortados, lattes, cappuccinos. Elevated, personalized, and made with care for every guest in line. Perfect as a standalone experience or paired with our catering package.",
     details: ["Made-to-order drinks", "Latte art on request", "Signature drink menus", "High-volume capable"],
   },
   {
     number: "03",
-    icon: "/icon-cold-brew.png",
+    icon: "/r/icon-cold-brew.webp",
     title: "Cold Brew",
     body: "Slow-steeped in-house with our Costa Rican single-origin beans and served straight and dark, no cream, no foam. Bottled and available by email order, alongside our iced lattes and whole bean coffee bags.",
     details: ["Single-origin Costa Rican beans", "Served straight and dark", "Bottled cold brew and iced lattes", "Order by email"],
   },
   {
     number: "04",
-    icon: "/icon-drip-coffee.png",
+    icon: "/r/icon-drip-coffee.webp",
     title: "Drip Coffee",
     body: "Cafe chorreado, Costa Rican drip coffee. Fully black, no foam, brewed from the beans we import directly from the farms.",
     details: ["Cafe chorreado, Costa Rican style", "Fully black, no foam", "Specialty-grade drip coffee", "Brewed from directly imported beans"],
@@ -171,7 +175,7 @@ function BottledIcedLattes() {
             </p>
             <a
               href="mailto:info@taigapuravidacoffee.com"
-              className="text-[#5C2D0E]/70 hover:text-[#2B1608] text-[10px] sm:text-xs tracking-[0.2em] uppercase underline underline-offset-4 transition-colors"
+              className="text-[#5C2D0E]/70 hover:text-[#2B1608] text-[10px] sm:text-xs tracking-[0.2em] uppercase underline underline-offset-4 transition-colors inline-block py-3 -my-3"
             >
               Order by email
             </a>
@@ -182,6 +186,8 @@ function BottledIcedLattes() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-iced-lattes-four-flavors.webp"
+              srcSet="/r/photo-iced-lattes-four-flavors-360.webp 360w, /r/photo-iced-lattes-four-flavors-480.webp 480w, /r/photo-iced-lattes-four-flavors-640.webp 640w, /r/photo-iced-lattes-four-flavors-800.webp 800w, /r/photo-iced-lattes-four-flavors-1000.webp 1000w, /r/photo-iced-lattes-four-flavors-1200.webp 1200w"
+              sizes="(min-width: 1024px) 578px, (min-width: 640px) 449px, (min-width: 480px) 594px, 386px"
               width={1200}
               height={800}
               loading="lazy"
@@ -193,6 +199,8 @@ function BottledIcedLattes() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-iced-latte-mexican.webp"
+              srcSet="/r/photo-iced-latte-mexican-360.webp 360w, /r/photo-iced-latte-mexican-480.webp 480w, /r/photo-iced-latte-mexican-640.webp 640w, /r/photo-iced-latte-mexican-667.webp 667w"
+              sizes="(min-width: 1024px) 280px, (min-width: 640px) 215px, (min-width: 480px) 290px, 186px"
               width={667}
               height={1000}
               loading="lazy"
@@ -204,6 +212,8 @@ function BottledIcedLattes() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-iced-latte-strawberry.webp"
+              srcSet="/r/photo-iced-latte-strawberry-360.webp 360w, /r/photo-iced-latte-strawberry-480.webp 480w, /r/photo-iced-latte-strawberry-640.webp 640w, /r/photo-iced-latte-strawberry-667.webp 667w"
+              sizes="(min-width: 1024px) 280px, (min-width: 640px) 215px, (min-width: 480px) 290px, 186px"
               width={667}
               height={1000}
               loading="lazy"
@@ -238,6 +248,10 @@ function WhatWeBring() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-cart-front.jpg"
+              srcSet="/r/photo-cart-front-360.webp 360w, /r/photo-cart-front-480.webp 480w, /r/photo-cart-front-640.webp 640w, /r/photo-cart-front-800.webp 800w, /r/photo-cart-front-1000.webp 1000w, /r/photo-cart-front-1066.webp 1066w"
+              sizes="(min-width: 1024px) 550px, (min-width: 640px) 422px, (min-width: 480px) 594px, 385px"
+              loading="lazy"
+              decoding="async"
               alt="Taiga branded coffee cart at an event with branded espresso cups"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/5", objectPosition: "center", maxHeight: "560px" }}
@@ -351,6 +365,10 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-cart-front.jpg"
+              srcSet="/r/photo-cart-front-360.webp 360w, /r/photo-cart-front-480.webp 480w, /r/photo-cart-front-640.webp 640w, /r/photo-cart-front-800.webp 800w, /r/photo-cart-front-1000.webp 1000w, /r/photo-cart-front-1066.webp 1066w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 293px, (min-width: 480px) 594px, 385px"
+              loading="lazy"
+              decoding="async"
               alt="Taiga branded coffee cart with La Marzocco espresso machine"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "3/4", objectPosition: "center", maxHeight: "400px" }}
@@ -360,6 +378,8 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-event-cart-storefront.webp"
+              srcSet="/r/photo-event-cart-storefront-360.webp 360w, /r/photo-event-cart-storefront-480.webp 480w, /r/photo-event-cart-storefront-640.webp 640w, /r/photo-event-cart-storefront-800.webp 800w, /r/photo-event-cart-storefront-1000.webp 1000w, /r/photo-event-cart-storefront-1152.webp 1152w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 322px, (min-width: 480px) 594px, 385px"
               width={1152}
               height={1400}
               loading="lazy"
@@ -373,6 +393,10 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-barista-cart.jpg"
+              srcSet="/r/photo-barista-cart-360.webp 360w, /r/photo-barista-cart-480.webp 480w, /r/photo-barista-cart-640.webp 640w, /r/photo-barista-cart-800.webp 800w, /r/photo-barista-cart-1000.webp 1000w, /r/photo-barista-cart-1066.webp 1066w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 293px, (min-width: 480px) 594px, 385px"
+              loading="lazy"
+              decoding="async"
               alt="Taiga barista preparing drinks at the coffee cart"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "3/4", objectPosition: "center top", maxHeight: "400px" }}
@@ -383,6 +407,10 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-service-moment.jpg"
+              srcSet="/r/photo-service-moment-360.webp 360w, /r/photo-service-moment-480.webp 480w, /r/photo-service-moment-640.webp 640w, /r/photo-service-moment-800.webp 800w, /r/photo-service-moment-1000.webp 1000w, /r/photo-service-moment-1200.webp 1200w"
+              sizes="(min-width: 1024px) 577px, (min-width: 640px) 504px, (min-width: 480px) 594px, 434px"
+              loading="lazy"
+              decoding="async"
               alt="Barista handing a Taiga cup to a guest at an event"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "340px" }}
@@ -392,6 +420,10 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-cart-wide.jpg"
+              srcSet="/r/photo-cart-wide-360.webp 360w, /r/photo-cart-wide-480.webp 480w, /r/photo-cart-wide-640.webp 640w, /r/photo-cart-wide-800.webp 800w, /r/photo-cart-wide-1000.webp 1000w, /r/photo-cart-wide-1200.webp 1200w"
+              sizes="(min-width: 1024px) 577px, (min-width: 640px) 504px, (min-width: 480px) 594px, 434px"
+              loading="lazy"
+              decoding="async"
               alt="Full Taiga coffee cart setup with barista and guest"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "340px" }}
@@ -402,6 +434,8 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-event-drink-handoff-2.webp"
+              srcSet="/r/photo-event-drink-handoff-2-360.webp 360w, /r/photo-event-drink-handoff-2-480.webp 480w, /r/photo-event-drink-handoff-2-640.webp 640w, /r/photo-event-drink-handoff-2-800.webp 800w, /r/photo-event-drink-handoff-2-1000.webp 1000w, /r/photo-event-drink-handoff-2-1200.webp 1200w"
+              sizes="(min-width: 1024px) 577px, (min-width: 640px) 504px, (min-width: 480px) 594px, 433px"
               width={1600}
               height={1067}
               loading="lazy"
@@ -415,6 +449,8 @@ function CateringInAction() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-event-grinder-espresso-machine.webp"
+              srcSet="/r/photo-event-grinder-espresso-machine-360.webp 360w, /r/photo-event-grinder-espresso-machine-480.webp 480w, /r/photo-event-grinder-espresso-machine-640.webp 640w, /r/photo-event-grinder-espresso-machine-800.webp 800w, /r/photo-event-grinder-espresso-machine-1000.webp 1000w, /r/photo-event-grinder-espresso-machine-1200.webp 1200w"
+              sizes="(min-width: 1024px) 577px, (min-width: 640px) 449px, (min-width: 480px) 594px, 385px"
               width={1400}
               height={1269}
               loading="lazy"

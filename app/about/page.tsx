@@ -47,7 +47,7 @@ function AboutHero() {
       {/* Large jaguar watermark — right side, all screens */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/logo-mark-amber.png"
+        src="/r/logo-mark-amber-800.webp" srcSet="/r/logo-mark-amber-480.webp 480w, /r/logo-mark-amber-800.webp 800w, /logo-mark-amber.png 1200w" sizes="(min-width: 1024px) 520px, (min-width: 640px) 338px, 44vw" width={1200} height={716} decoding="async"
         alt=""
         aria-hidden="true"
         className="absolute right-[-4%] top-1/2 -translate-y-1/2 pointer-events-none select-none"
@@ -98,11 +98,16 @@ function StorySection() {
               Sisters photo grid. The two smaller slots below the childhood photo
               are placeholders for the photos Tayna will send from her Costa Rica
               trip: swap the src on the two <img> tags, no layout changes needed.
+              For a new photo also run scripts/optimize-images.py and add its srcSet and sizes.
             */}
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-sisters-childhood.jpg"
+                srcSet="/r/photo-sisters-childhood-360.webp 360w, /r/photo-sisters-childhood-480.webp 480w, /r/photo-sisters-childhood-640.webp 640w, /r/photo-sisters-childhood-800.webp 800w, /r/photo-sisters-childhood-1000.webp 1000w, /r/photo-sisters-childhood-1200.webp 1200w"
+                sizes="(min-width: 1024px) 541px, (min-width: 640px) 413px, (min-width: 480px) 594px, 385px"
+                loading="lazy"
+                decoding="async"
                 alt="Tayna and Gaudy as little girls in Costa Rica"
                 className="col-span-2 rounded-2xl w-full object-cover"
                 style={{ aspectRatio: "4/3", objectPosition: "center" }}
@@ -110,6 +115,10 @@ function StorySection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-farm-cherries.jpg"
+                srcSet="/r/photo-farm-cherries-360.webp 360w, /r/photo-farm-cherries-480.webp 480w, /r/photo-farm-cherries-640.webp 640w, /r/photo-farm-cherries-800.webp 800w, /r/photo-farm-cherries-1000.webp 1000w"
+                sizes="(min-width: 1024px) 262px, (min-width: 640px) 197px, (min-width: 480px) 290px, 186px"
+                loading="lazy"
+                decoding="async"
                 alt="Picking ripe coffee cherries at a coffee farm in Costa Rica"
                 className="rounded-2xl w-full object-cover"
                 style={{ aspectRatio: "3/4", objectPosition: "center" }}
@@ -117,6 +126,10 @@ function StorySection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-farm-harvest.jpg"
+                srcSet="/r/photo-farm-harvest-360.webp 360w, /r/photo-farm-harvest-480.webp 480w, /r/photo-farm-harvest-640.webp 640w, /r/photo-farm-harvest-800.webp 800w, /r/photo-farm-harvest-1000.webp 1000w"
+                sizes="(min-width: 1024px) 350px, (min-width: 640px) 264px, (min-width: 480px) 388px, 248px"
+                loading="lazy"
+                decoding="async"
                 alt="Harvesting coffee cherries by hand in Costa Rica"
                 className="rounded-2xl w-full object-cover"
                 style={{ aspectRatio: "3/4", objectPosition: "center" }}
@@ -142,6 +155,10 @@ function OriginSection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-farm-field.jpg"
+                srcSet="/r/photo-farm-field-360.webp 360w, /r/photo-farm-field-480.webp 480w, /r/photo-farm-field-640.webp 640w, /r/photo-farm-field-800.webp 800w, /r/photo-farm-field-1000.webp 1000w"
+                sizes="(min-width: 1024px) 262px, (min-width: 640px) 197px, (min-width: 480px) 290px, 186px"
+                loading="lazy"
+                decoding="async"
                 alt="Standing among the coffee plants at a coffee farm in Costa Rica"
                 className="rounded-2xl w-full object-cover"
                 style={{ aspectRatio: "3/4", maxHeight: "300px" }}
@@ -149,6 +166,10 @@ function OriginSection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-farm-picking.jpg"
+                srcSet="/r/photo-farm-picking-360.webp 360w, /r/photo-farm-picking-480.webp 480w, /r/photo-farm-picking-640.webp 640w, /r/photo-farm-picking-800.webp 800w, /r/photo-farm-picking-1000.webp 1000w"
+                sizes="(min-width: 1024px) 262px, (min-width: 640px) 197px, (min-width: 480px) 290px, 186px"
+                loading="lazy"
+                decoding="async"
                 alt="Picking coffee at a coffee farm in Costa Rica"
                 className="rounded-2xl w-full object-cover mt-8"
                 style={{ aspectRatio: "3/4", maxHeight: "300px" }}
@@ -210,6 +231,8 @@ function CommunityCTA() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-event-drink-handoff-2.webp"
+                srcSet="/r/photo-event-drink-handoff-2-360.webp 360w, /r/photo-event-drink-handoff-2-480.webp 480w, /r/photo-event-drink-handoff-2-640.webp 640w, /r/photo-event-drink-handoff-2-800.webp 800w, /r/photo-event-drink-handoff-2-1000.webp 1000w, /r/photo-event-drink-handoff-2-1200.webp 1200w"
+                sizes="(min-width: 1024px) 609px, (min-width: 640px) 463px, (min-width: 480px) 669px, 433px"
                 width={1600}
                 height={1067}
                 loading="lazy"
