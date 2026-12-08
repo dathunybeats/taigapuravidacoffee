@@ -154,7 +154,7 @@ function Services() {
             <ScrollReveal key={s.title} delay={i * 80}>
               <div className="bg-white border border-[#EDD9B8]/60 rounded-2xl p-7 sm:p-10 h-full flex flex-col">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={s.icon} alt="" aria-hidden="true" className="w-16 h-16 object-contain mb-5 select-none" />
+                <img src={s.icon} alt="" aria-hidden="true" width={256} height={256} loading="lazy" decoding="async" className="w-16 h-16 object-contain mb-5 select-none" />
                 <p className="text-[#C4622D] text-[10px] tracking-[0.3em] uppercase mb-3">{s.number}</p>
                 <h3 className="text-[#2B1608] text-2xl sm:text-3xl mb-3">{s.title}</h3>
                 <p className="text-[#5C2D0E]/60 text-sm leading-6 font-light">{s.body}</p>
