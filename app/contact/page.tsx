@@ -50,6 +50,10 @@ function ContactHero() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/img-cup-branded.jpg"
+        srcSet="/r/img-cup-branded-360.webp 360w, /r/img-cup-branded-480.webp 480w, /r/img-cup-branded-640.webp 640w, /r/img-cup-branded-800.webp 800w, /r/img-cup-branded-1000.webp 1000w, /r/img-cup-branded-1200.webp 1200w"
+        sizes="(min-width: 1024px) 544px, (min-width: 640px) 540px, (min-width: 480px) 540px, 540px"
+        loading="lazy"
+        decoding="async"
         alt=""
         aria-hidden="true"
         className="absolute right-0 top-0 h-full w-[42%] object-cover object-center hidden sm:block pointer-events-none select-none"
@@ -62,7 +66,7 @@ function ContactHero() {
       {/* Mobile jaguar */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/logo-mark-black.png"
+        src="/r/logo-mark-black-480.webp" width={480} height={286} loading="lazy" decoding="async"
         alt=""
         aria-hidden="true"
         className="absolute right-3 bottom-3 brightness-0 invert pointer-events-none select-none sm:hidden"

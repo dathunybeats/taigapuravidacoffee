@@ -53,6 +53,10 @@ function Hero() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/img-cup-branded.jpg"
+        srcSet="/r/img-cup-branded-360.webp 360w, /r/img-cup-branded-480.webp 480w, /r/img-cup-branded-640.webp 640w, /r/img-cup-branded-800.webp 800w, /r/img-cup-branded-1000.webp 1000w, /r/img-cup-branded-1200.webp 1200w"
+        sizes="(min-width: 1024px) 824px, (min-width: 640px) 824px, (min-width: 480px) 824px, 824px"
+        loading="lazy"
+        decoding="async"
         alt=""
         aria-hidden="true"
         className="absolute right-0 top-0 h-full w-[45%] object-cover object-center hidden sm:block pointer-events-none select-none"
@@ -64,7 +68,7 @@ function Hero() {
       {/* Jaguar watermark — mobile only, natural aspect ratio */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/logo-mark-black.png"
+        src="/r/logo-mark-black-480.webp" width={480} height={286} loading="lazy" decoding="async"
         alt=""
         aria-hidden="true"
         className="absolute right-4 bottom-4 brightness-0 invert pointer-events-none select-none sm:hidden"
@@ -186,6 +190,10 @@ function WhatWeBring() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-cart-front.jpg"
+              srcSet="/r/photo-cart-front-360.webp 360w, /r/photo-cart-front-480.webp 480w, /r/photo-cart-front-640.webp 640w, /r/photo-cart-front-800.webp 800w, /r/photo-cart-front-1000.webp 1000w, /r/photo-cart-front-1066.webp 1066w"
+              sizes="(min-width: 1024px) 550px, (min-width: 640px) 422px, (min-width: 480px) 594px, 385px"
+              loading="lazy"
+              decoding="async"
               alt="Taiga branded coffee cart at an event with branded espresso cups"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/5", objectPosition: "center", maxHeight: "560px" }}
@@ -240,6 +248,10 @@ function PhotoStrip() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-machine-cups.jpg"
+              srcSet="/r/photo-machine-cups-360.webp 360w, /r/photo-machine-cups-480.webp 480w, /r/photo-machine-cups-640.webp 640w, /r/photo-machine-cups-800.webp 800w, /r/photo-machine-cups-1000.webp 1000w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 293px, (min-width: 480px) 290px, 186px"
+              loading="lazy"
+              decoding="async"
               alt="Taiga espresso machine and branded cups at the coffee cart"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "3/4", objectPosition: "center", maxHeight: "320px" }}
@@ -247,6 +259,10 @@ function PhotoStrip() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-chorreado.jpg"
+              srcSet="/r/photo-chorreado-360.webp 360w, /r/photo-chorreado-480.webp 480w, /r/photo-chorreado-640.webp 640w, /r/photo-chorreado-682.webp 682w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 293px, (min-width: 480px) 290px, 186px"
+              loading="lazy"
+              decoding="async"
               alt="Cafe chorreado, Costa Rican pour-over coffee, served black alongside a bag of Taiga specialty coffee"
               className="rounded-2xl w-full object-cover mt-8"
               style={{ aspectRatio: "3/4", objectPosition: "center", maxHeight: "320px" }}
@@ -254,6 +270,8 @@ function PhotoStrip() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-event-grinder-espresso-machine.webp"
+              srcSet="/r/photo-event-grinder-espresso-machine-360.webp 360w, /r/photo-event-grinder-espresso-machine-480.webp 480w, /r/photo-event-grinder-espresso-machine-640.webp 640w, /r/photo-event-grinder-espresso-machine-800.webp 800w, /r/photo-event-grinder-espresso-machine-1000.webp 1000w, /r/photo-event-grinder-espresso-machine-1200.webp 1200w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 353px, (min-width: 480px) 353px, 353px"
               width={1400}
               height={1269}
               loading="lazy"
@@ -293,6 +311,10 @@ function CorporateEvents() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-cart-front.jpg"
+              srcSet="/r/photo-cart-front-360.webp 360w, /r/photo-cart-front-480.webp 480w, /r/photo-cart-front-640.webp 640w, /r/photo-cart-front-800.webp 800w, /r/photo-cart-front-1000.webp 1000w, /r/photo-cart-front-1066.webp 1066w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 293px, (min-width: 480px) 594px, 385px"
+              loading="lazy"
+              decoding="async"
               alt="Taiga branded coffee cart with La Marzocco espresso machine at a corporate venue"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "3/4", objectPosition: "center", maxHeight: "400px" }}
@@ -302,6 +324,10 @@ function CorporateEvents() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-espresso-pull.jpg"
+              srcSet="/r/photo-espresso-pull-360.webp 360w, /r/photo-espresso-pull-480.webp 480w, /r/photo-espresso-pull-640.webp 640w, /r/photo-espresso-pull-800.webp 800w, /r/photo-espresso-pull-1000.webp 1000w, /r/photo-espresso-pull-1066.webp 1066w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 293px, (min-width: 480px) 594px, 385px"
+              loading="lazy"
+              decoding="async"
               alt="Espresso being pulled into a Taiga branded cup"
               className="rounded-2xl w-full object-cover sm:mt-10"
               style={{ aspectRatio: "3/4", objectPosition: "center", maxHeight: "400px" }}
@@ -311,6 +337,10 @@ function CorporateEvents() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-barista-cart.jpg"
+              srcSet="/r/photo-barista-cart-360.webp 360w, /r/photo-barista-cart-480.webp 480w, /r/photo-barista-cart-640.webp 640w, /r/photo-barista-cart-800.webp 800w, /r/photo-barista-cart-1000.webp 1000w, /r/photo-barista-cart-1066.webp 1066w"
+              sizes="(min-width: 1024px) 379px, (min-width: 640px) 293px, (min-width: 480px) 594px, 385px"
+              loading="lazy"
+              decoding="async"
               alt="Taiga barista preparing drinks at the coffee cart"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "3/4", objectPosition: "center top", maxHeight: "400px" }}
@@ -321,6 +351,10 @@ function CorporateEvents() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-service-moment.jpg"
+              srcSet="/r/photo-service-moment-360.webp 360w, /r/photo-service-moment-480.webp 480w, /r/photo-service-moment-640.webp 640w, /r/photo-service-moment-800.webp 800w, /r/photo-service-moment-1000.webp 1000w, /r/photo-service-moment-1200.webp 1200w"
+              sizes="(min-width: 1024px) 577px, (min-width: 640px) 504px, (min-width: 480px) 594px, 434px"
+              loading="lazy"
+              decoding="async"
               alt="Barista handing a Taiga cup to a guest at a corporate event"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "340px" }}
@@ -330,6 +364,10 @@ function CorporateEvents() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/photo-cart-wide.jpg"
+              srcSet="/r/photo-cart-wide-360.webp 360w, /r/photo-cart-wide-480.webp 480w, /r/photo-cart-wide-640.webp 640w, /r/photo-cart-wide-800.webp 800w, /r/photo-cart-wide-1000.webp 1000w, /r/photo-cart-wide-1200.webp 1200w"
+              sizes="(min-width: 1024px) 577px, (min-width: 640px) 504px, (min-width: 480px) 594px, 434px"
+              loading="lazy"
+              decoding="async"
               alt="Full Taiga coffee cart setup with barista and guest at a corporate venue"
               className="rounded-2xl w-full object-cover"
               style={{ aspectRatio: "4/3", objectPosition: "center", maxHeight: "340px" }}
@@ -394,6 +432,8 @@ function AboutTeaser() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-event-cart-storefront.webp"
+                srcSet="/r/photo-event-cart-storefront-360.webp 360w, /r/photo-event-cart-storefront-480.webp 480w, /r/photo-event-cart-storefront-640.webp 640w, /r/photo-event-cart-storefront-800.webp 800w, /r/photo-event-cart-storefront-1000.webp 1000w, /r/photo-event-cart-storefront-1152.webp 1152w"
+                sizes="(min-width: 1024px) 550px, (min-width: 640px) 422px, (min-width: 480px) 594px, 385px"
                 width={1152}
                 height={1400}
                 loading="lazy"
@@ -406,6 +446,8 @@ function AboutTeaser() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/photo-event-drink-handoff-inset.webp"
+                srcSet="/r/photo-event-drink-handoff-inset-360.webp 360w, /r/photo-event-drink-handoff-inset-480.webp 480w, /r/photo-event-drink-handoff-inset-640.webp 640w, /r/photo-event-drink-handoff-inset-800.webp 800w"
+                sizes="(min-width: 1024px) 220px, (min-width: 640px) 169px, (min-width: 480px) 238px, 154px"
                 width={800}
                 height={800}
                 loading="lazy"
@@ -483,7 +525,7 @@ function SiteFooter() {
           <div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/logo-horizontal.png"
+              src="/r/logo-horizontal-400.webp" width={400} height={144}
               alt="Taiga Pura Vida Coffee"
               className="h-7 object-contain brightness-0 invert opacity-70 mb-3"
               style={{ width: "auto" }}
