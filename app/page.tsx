@@ -515,7 +515,7 @@ function QuoteSection() {
 
 function SiteFooter() {
   const linkCls =
-    "text-[#EDD9B8]/45 hover:text-[#EDD9B8] text-[10px] tracking-[0.2em] uppercase transition-colors";
+    "text-[#EDD9B8]/45 hover:text-[#EDD9B8] text-[10px] tracking-[0.2em] uppercase transition-colors inline-block py-3 -my-3";
 
   return (
     <footer className="bg-[#2B1608] border-t border-[#EDD9B8]/10 py-12 sm:py-16">
@@ -558,7 +558,7 @@ function SiteFooter() {
           {/* TODO: update email once Zoho is set up */}
           <a
             href="mailto:info@taigapuravidacoffee.com"
-            className="text-[#EDD9B8]/20 hover:text-[#EDD9B8]/50 text-xs transition-colors"
+            className="text-[#EDD9B8]/20 hover:text-[#EDD9B8]/50 text-xs transition-colors inline-block py-3 -my-3"
           >
             info@taigapuravidacoffee.com
           </a>
