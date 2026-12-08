@@ -35,3 +35,9 @@ for name, ws in {"logo-horizontal": [400], "logo-mark-black": [480], "logo-mark-
     for w in ws:
         im.resize((w, round(oh * w / ow)), Image.LANCZOS).save(os.path.join(out, f"{name}-{w}.webp"), "WEBP", lossless=True, method=6)
     print(name, ow, "x", oh, "->", ws)
+
+# Drink icons: near-lossless WebP at the same 256 px size (about a quarter of the PNG weight).
+for f in sorted(glob.glob(os.path.join(root, "icon-*.png"))):
+    name = os.path.splitext(os.path.basename(f))[0]
+    Image.open(f).convert("RGBA").save(os.path.join(out, name + ".webp"), "WEBP", quality=90, alpha_quality=100, method=6)
+    print(name, "-> webp")

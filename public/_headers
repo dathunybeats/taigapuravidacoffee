@@ -7,11 +7,9 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
 
 # Cache rules. Files in /_next/static have a hash in their name, so they can be kept for a year.
-# Photos, icons and fonts keep their names, so they are kept for a week (fonts 30 days), then rechecked.
+# Photos, icons and fonts (the /r folder is all .webp) keep their names, so they are kept for a week (fonts 30 days), then rechecked.
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
-/r/*
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 /fonts/*
   Cache-Control: public, max-age=2592000
 /*.jpg

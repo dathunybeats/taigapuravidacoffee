@@ -95,28 +95,28 @@ function ServicesHero() {
 const services = [
   {
     number: "01",
-    icon: "/icon-latte.png",
+    icon: "/r/icon-latte.webp",
     title: "Coffee Catering",
     body: "Our flagship service. A full-service mobile coffee bar with trained baristas, specialty-grade Costa Rican beans, and everything needed for a seamless, memorable experience, from setup to teardown.",
     details: ["Espresso-based drinks", "Seasonal specialties", "Dairy-free & decaf options", "Branded cups available"],
   },
   {
     number: "02",
-    icon: "/icon-iced-coffee.png",
+    icon: "/r/icon-iced-coffee.webp",
     title: "Espresso Bar",
     body: "Hand-crafted drinks made to order. Cortados, lattes, cappuccinos. Elevated, personalized, and made with care for every guest in line. Perfect as a standalone experience or paired with our catering package.",
     details: ["Made-to-order drinks", "Latte art on request", "Signature drink menus", "High-volume capable"],
   },
   {
     number: "03",
-    icon: "/icon-cold-brew.png",
+    icon: "/r/icon-cold-brew.webp",
     title: "Cold Brew",
     body: "Slow-steeped in-house with our Costa Rican single-origin beans and served straight and dark, no cream, no foam. Bottled and available by email order, alongside our iced lattes and whole bean coffee bags.",
     details: ["Single-origin Costa Rican beans", "Served straight and dark", "Bottled cold brew and iced lattes", "Order by email"],
   },
   {
     number: "04",
-    icon: "/icon-drip-coffee.png",
+    icon: "/r/icon-drip-coffee.webp",
     title: "Drip Coffee",
     body: "Cafe chorreado, Costa Rican drip coffee. Fully black, no foam, brewed from the beans we import directly from the farms.",
     details: ["Cafe chorreado, Costa Rican style", "Fully black, no foam", "Specialty-grade drip coffee", "Brewed from directly imported beans"],

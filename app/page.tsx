@@ -114,25 +114,25 @@ function Hero() {
 const services = [
   {
     number: "01",
-    icon: "/icon-latte.png",
+    icon: "/r/icon-latte.webp",
     title: "Coffee Catering",
     body: "From intimate office gatherings to large corporate events, we bring a full-service espresso bar, trained baristas, and specialty-grade beans, all in one booking.",
   },
   {
     number: "02",
-    icon: "/icon-iced-coffee.png",
+    icon: "/r/icon-iced-coffee.webp",
     title: "Espresso Bar",
     body: "Hand-crafted drinks made to order. Cortados, lattes, cappuccinos. Elevated, personalized, and made with care for every guest in line.",
   },
   {
     number: "03",
-    icon: "/icon-cold-brew.png",
+    icon: "/r/icon-cold-brew.webp",
     title: "Cold Brew",
     body: "Slow-steeped in-house with our Costa Rican single-origin beans and served straight and dark, no cream, no foam. Bottled and available by email order, alongside our iced lattes and whole bean coffee.",
   },
   {
     number: "04",
-    icon: "/icon-drip-coffee.png",
+    icon: "/r/icon-drip-coffee.webp",
     title: "Drip Coffee",
     body: "Cafe chorreado, Costa Rican drip coffee. Fully black, no foam, brewed from the beans we import directly from the farms.",
   },
