@@ -175,7 +175,7 @@ function BottledIcedLattes() {
             </p>
             <a
               href="mailto:info@taigapuravidacoffee.com"
-              className="text-[#5C2D0E]/70 hover:text-[#2B1608] text-[10px] sm:text-xs tracking-[0.2em] uppercase underline underline-offset-4 transition-colors"
+              className="text-[#5C2D0E]/70 hover:text-[#2B1608] text-[10px] sm:text-xs tracking-[0.2em] uppercase underline underline-offset-4 transition-colors inline-block py-3 -my-3"
             >
               Order by email
             </a>
