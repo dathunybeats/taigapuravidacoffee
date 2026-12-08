@@ -29,7 +29,7 @@ export default function SiteFooter() {
             <a href="/about"   className={linkCls} style={navStyle}>About</a>
             <a href="/services" className={linkCls} style={navStyle}>Services</a>
             <a href="/contact" className={linkCls} style={navStyle}>Get a Quote</a>
-            <a href="https://instagram.com/taigapuravidacoffee" target="_blank" rel="noopener noreferrer" className={linkCls} style={navStyle}>Instagram</a>
+            <a href="https://www.instagram.com/taiga_puravidacoffee/" target="_blank" rel="noopener noreferrer" className={linkCls} style={navStyle}>Instagram</a>
           </nav>
         </div>
 
