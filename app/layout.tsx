@@ -40,6 +40,10 @@ export default function RootLayout({
       lang="en"
       className={`${barlowCondensed.variable} h-full antialiased`}
     >
+      <head>
+        <link rel="preload" href="/fonts/GTFlexaLight-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/ElHidrant-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

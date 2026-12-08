@@ -3,7 +3,8 @@
 /* ── Custom fonts ── */
 @font-face {
   font-family: 'GT Flexa';
-  src: url('/fonts/GTFlexaLight.woff2') format('woff2'),
+  src: url('/fonts/GTFlexaLight-latin.woff2') format('woff2'),
+       url('/fonts/GTFlexaLight.woff2') format('woff2'),
        url('/fonts/GTFlexaLight.woff') format('woff');
   font-weight: 300;
   font-style: normal;
@@ -12,7 +13,8 @@
 
 @font-face {
   font-family: 'El Hidrant';
-  src: url('/fonts/ElHidrant.ttf') format('truetype');
+  src: url('/fonts/ElHidrant-latin.woff2') format('woff2'),
+       url('/fonts/ElHidrant.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -258,6 +260,11 @@ button, [role="button"], a, select, label[for] {
 
 .reveal {
   opacity: 0;
+}
+
+/* If scripts are off or fail to run, show the content instead of leaving it hidden. */
+@media (scripting: none) {
+  .reveal { opacity: 1; }
 }
 
 .reveal.is-visible {
