@@ -76,7 +76,7 @@ function Hero() {
       />
 
       <div className="relative z-10 max-w-6xl mx-auto w-full px-5 sm:px-12 page-enter">
-        <p className="text-[#C4622D] text-[10px] sm:text-xs tracking-[0.35em] uppercase mb-5 sm:mb-6">
+        <p className="text-[#C4622D] text-[10px] sm:text-xs tracking-[0.35em] max-[380px]:tracking-[0.2em] uppercase mb-5 sm:mb-6">
           Charlottesville, VA · Coffee Catering
         </p>
 
@@ -241,7 +241,7 @@ function WhatWeBring() {
 
 function PhotoStrip() {
   return (
-    <section className="bg-[#FAF6F0] pb-20 sm:pb-32">
+    <section className="bg-[#FAF6F0] pt-12 sm:pt-20">
       <div className="max-w-6xl mx-auto px-5 sm:px-12">
         <ScrollReveal>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
@@ -291,7 +291,7 @@ function PhotoStrip() {
 
 function CorporateEvents() {
   return (
-    <section className="bg-[#FAF6F0] py-20 sm:py-32">
+    <section className="bg-[#FAF6F0] pt-14 pb-20 sm:pt-20 sm:pb-32">
       <div className="max-w-6xl mx-auto px-5 sm:px-12">
 
         <ScrollReveal>
@@ -453,7 +453,7 @@ function AboutTeaser() {
                 loading="lazy"
                 decoding="async"
                 alt="Taiga barista handing an iced coffee to a guest at the cart"
-                className="absolute -bottom-6 -left-4 sm:-left-8 w-2/5 rounded-xl object-cover border-4 border-white shadow-lg"
+                className="absolute -bottom-6 -left-2 sm:-left-8 w-2/5 rounded-xl object-cover border-4 border-white shadow-lg"
                 style={{ aspectRatio: "1" }}
               />
             </div>
